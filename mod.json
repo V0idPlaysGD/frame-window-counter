@@ -1,0 +1,9 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091" },
+    "version": "v1.0.0",
+    "id": "v0idplaysgd.frame-window-counter",
+    "name": "Frame Window Counter",
+    "developer": "V0idPlaysGD",
+    "description": "Counts frame windows."
+}
